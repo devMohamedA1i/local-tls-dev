@@ -1,0 +1,5 @@
+*.local.test {
+	tls internal
+	encode gzip
+	reverse_proxy host.docker.internal:5173
+}
